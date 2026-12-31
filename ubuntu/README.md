@@ -1,3 +1,11 @@
+# Частина 2 - Встановлення Ansible на віртуальні машини
+
+## Запуск віртуальних машин
+
+`docker compose up`
+
+## Підключення до та між віртуальними машинами
+
 `docker inspect qemu-ubuntu-1 -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}'` - отримання ip першої віртуальної машини
 `docker inspect qemu-ubuntu-2 -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}'` - отримання ip другої віртуальної машини
 
