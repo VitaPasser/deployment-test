@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<policyDefinitions revision="1.0" schemaVersion="1.0">
+  <policyNamespaces>
+    <target prefix="rcblock" namespace="Custom.Policies.RcBlock" />
+  </policyNamespaces>
+  <resources minRequiredRevision="1.0" />
+  <supportedOn>
+    <definitions>
+      <definition name="Win10" displayName="$(string.Win10)" />
+    </definitions>
+  </supportedOn>
+  <categories>
+    <category name="RcBlock" displayName="$(string.Category)" />
+  </categories>
+  <policies>
+    <policy name="BlockRightClick" class="User" displayName="$(string.Block)"
+            explainText="$(string.Explain)" key="SOFTWARE\Policies\RcBlock" valueName="Enabled">
+      <parentCategory ref="RcBlock" />
+      <supportedOn ref="Win10" />
+      <enabledValue><decimal value="1" /></enabledValue>
+      <disabledValue><decimal value="0" /></disabledValue>
+    </policy>
+  </policies>
+</policyDefinitions>

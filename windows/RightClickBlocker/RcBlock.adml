@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<policyDefinitionResources revision="1.0" schemaVersion="1.0">
+  <displayName>RcBlock</displayName>
+  <description>RcBlock</description>
+  <resources>
+    <stringTable>
+      <string id="Category">RcBlock</string>
+      <string id="Block">Disable the right mouse button</string>
+      <string id="Explain">Enabled: the right mouse button is blocked. Disabled or not set: it functions as usual.</string>
+      <string id="Win10">Windows 10</string>
+    </stringTable>
+  </resources>
+</policyDefinitionResources>
