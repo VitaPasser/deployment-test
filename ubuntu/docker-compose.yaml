@@ -1,0 +1,44 @@
+services:
+  qemu-ubuntu-1:
+    image: qemux/qemu
+    container_name: qemu-ubuntu-1
+    environment:
+      BOOT: "ubuntus"
+    devices:
+      - /dev/kvm
+      - /dev/net/tun
+    cap_add:
+      - NET_ADMIN
+    ports:
+      - 127.0.0.1:8007:8006
+      - 2221:22
+    volumes:
+      - ./qemu1:/storage
+    restart: always
+    stop_grace_period: 2m
+    networks:
+      - vms_net
+
+  qemu-ubuntu-2:
+    image: qemux/qemu
+    container_name: qemu-ubuntu-2
+    environment:
+      BOOT: "ubuntus"
+    devices:
+      - /dev/kvm
+      - /dev/net/tun
+    cap_add:
+      - NET_ADMIN
+    ports:
+      - 127.0.0.1:8008:8006
+      - 2222:22
+    volumes:
+      - ./qemu2:/storage
+    restart: always
+    stop_grace_period: 2m
+    networks:
+      - vms_net
+        # ipv4_address: 172.28.0.2
+
+networks:
+  vms_net:
